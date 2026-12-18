@@ -1,10 +1,18 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-17",
   "posts": [
+    {
+      "title": "Telling it Slant",
+      "subtitle": "How a reclusive poet became the muse for a song",
+      "date": "Dec 17, 2026",
+      "link": "https://kenmackmusic.substack.com/p/telling-it-slant",
+      "image": "https://substackcdn.com/image/fetch/$s_!9fxu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0cd4ec0c-5cd0-4af4-9d1e-1401d7e57efd_544x640.jpeg",
+      "featured": false
+    },
     {
       "title": "First Takes",
       "subtitle": "An open house at Five Points Recording turns into a jam session",
-      "date": "Nov 21, 2026",
+      "date": "Nov 20, 2026",
       "link": "https://kenmackmusic.substack.com/p/first-takes",
       "image": "https://substackcdn.com/image/fetch/$s_!YLvw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0500af68-e77a-43cc-aa48-32c81ed916f6_4000x2252.jpeg",
       "featured": false
@@ -15,14 +23,6 @@
       "date": "Sep 15, 2026",
       "link": "https://kenmackmusic.substack.com/p/finding-humanity",
       "image": "images/blog-finding-humanity.jpg",
-      "featured": false
-    },
-    {
-      "title": "\u201cCarolina in the Pines\u201d",
-      "subtitle": "This song made an impression on me when as a boy I first heard it. \"Carolina in the Pines\" by Michael Martin Murphey, 1975",
-      "date": "Sep 8, 2026",
-      "link": "https://kenmackmusic.substack.com/p/carolina-in-the-pines",
-      "image": "https://substackcdn.com/image/fetch/$s_!iIee!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F886561e3-7f1c-4d54-94b3-55b20703c942_1536x1024.jpeg",
       "featured": false
     },
     {
