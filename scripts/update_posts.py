@@ -13,10 +13,12 @@ import xml.etree.ElementTree as ET
 from datetime import datetime
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 FEED_URL = "https://kenmackmusic.substack.com/feed"
 OUT = Path(__file__).resolve().parent.parent / "posts.json"
 SHOW = 4
+LOCAL = ZoneInfo("America/Chicago")  # show dates as Ken sees them in Huntsville
 FEATURED_SLUG = "grace-note"
 
 # Posts whose image on this site should be Ken's own file rather than the feed's.
@@ -47,7 +49,7 @@ def parse(xml_bytes):
         if not title or not link:
             continue
         subtitle = (item.findtext("description") or "").strip()
-        when = parsedate_to_datetime(item.findtext("pubDate"))
+        when = parsedate_to_datetime(item.findtext("pubDate")).astimezone(LOCAL)
         enclosure = item.find("enclosure")
         image = enclosure.get("url") if enclosure is not None else None
         slug = slug_of(link)
