@@ -5,7 +5,7 @@ name: Update blog posts
 
 on:
   schedule:
-    - cron: "17 11 * * *"   # every day at 11:17 UTC (about 6 a.m. in Huntsville)
+    - cron: "17 */3 * * *"   # every day at 11:17 UTC (about 6 a.m. in Huntsville)
   workflow_dispatch:
 
 permissions:
