@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-25",
   "posts": [
+    {
+      "title": "My Favorite Gift",
+      "subtitle": "She gave it to me twice",
+      "date": "Dec 24, 2026",
+      "link": "https://kenmackmusic.substack.com/p/my-favorite-gift",
+      "image": "images/banner-honeysuckle.jpg",
+      "featured": false
+    },
     {
       "title": "Telling it Slant",
       "subtitle": "How a reclusive poet became the muse for a song",
@@ -15,14 +23,6 @@
       "date": "Nov 20, 2026",
       "link": "https://kenmackmusic.substack.com/p/first-takes",
       "image": "https://substackcdn.com/image/fetch/$s_!YLvw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0500af68-e77a-43cc-aa48-32c81ed916f6_4000x2252.jpeg",
-      "featured": false
-    },
-    {
-      "title": "Finding Humanity",
-      "subtitle": "Under a soft white belly",
-      "date": "Sep 14, 2026",
-      "link": "https://kenmackmusic.substack.com/p/finding-humanity",
-      "image": "images/blog-finding-humanity.jpg",
       "featured": false
     },
     {

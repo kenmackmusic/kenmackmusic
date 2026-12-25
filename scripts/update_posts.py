@@ -32,8 +32,7 @@ IMAGE_OVERRIDES = {
 
 
 HEADERS = {
-    # Substack often refuses requests that don't look like a feed reader or browser.
-    "User-Agent": "Mozilla/5.0 (compatible; Feedly/1.0; +https://kenmackmusic.com)",
+    "User-Agent": "kenmackmusic.com post updater (+https://kenmackmusic.com)",
     "Accept": "application/rss+xml, application/xml;q=0.9, */*;q=0.8",
 }
 
