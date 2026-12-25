@@ -8,6 +8,7 @@ is left exactly as it is, so the site keeps showing the last good list.
 
 import json
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime
@@ -30,10 +31,24 @@ IMAGE_OVERRIDES = {
 }
 
 
+HEADERS = {
+    # Substack often refuses requests that don't look like a feed reader or browser.
+    "User-Agent": "Mozilla/5.0 (compatible; Feedly/1.0; +https://kenmackmusic.com)",
+    "Accept": "application/rss+xml, application/xml;q=0.9, */*;q=0.8",
+}
+
+
 def fetch_feed():
-    req = urllib.request.Request(FEED_URL, headers={"User-Agent": "kenmackmusic.com post updater"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read()
+    last = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(FEED_URL, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return resp.read()
+        except Exception as err:  # try again after a short pause
+            last = err
+            time.sleep(20)
+    raise last
 
 
 def slug_of(link):
