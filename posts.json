@@ -1,12 +1,20 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-29",
   "posts": [
+    {
+      "title": "Two Minutes of Moonlight",
+      "subtitle": "For a couple of days it had been cloudy, rainy and cold.",
+      "date": "Dec 28, 2026",
+      "link": "https://kenmackmusic.substack.com/p/two-minutes-of-moonlight",
+      "image": "https://substackcdn.com/image/fetch/$s_!-ufp!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1824f0fa-594d-4368-8bc3-5505134332a1_324x324.jpeg",
+      "featured": false
+    },
     {
       "title": "My Favorite Gift",
       "subtitle": "She gave it to me twice",
-      "date": "Dec 24, 2026",
+      "date": "Dec 22, 2026",
       "link": "https://kenmackmusic.substack.com/p/my-favorite-gift",
-      "image": "images/banner-honeysuckle.jpg",
+      "image": "https://substackcdn.com/image/fetch/$s_!oFvp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7972f644-ea31-4260-8576-5011c96a8228_506x900.jpeg",
       "featured": false
     },
     {
@@ -15,14 +23,6 @@
       "date": "Dec 17, 2026",
       "link": "https://kenmackmusic.substack.com/p/telling-it-slant",
       "image": "https://substackcdn.com/image/fetch/$s_!9fxu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0cd4ec0c-5cd0-4af4-9d1e-1401d7e57efd_544x640.jpeg",
-      "featured": false
-    },
-    {
-      "title": "First Takes",
-      "subtitle": "An open house at Five Points Recording turns into a jam session",
-      "date": "Nov 20, 2026",
-      "link": "https://kenmackmusic.substack.com/p/first-takes",
-      "image": "https://substackcdn.com/image/fetch/$s_!YLvw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0500af68-e77a-43cc-aa48-32c81ed916f6_4000x2252.jpeg",
       "featured": false
     },
     {
